@@ -1,4 +1,4 @@
-# Rabiya Custom: сайт-портфолио на React
+# Japain Studio: сайт-портфолио на React
 
 Сайт для кастомной одежды, кукол OOAK, 3D-фигурок и других работ.
 Стек: React 18, Vite, чистый CSS.
